@@ -16,6 +16,18 @@ body.template-homepage {
     padding-bottom: 0;
 }
 
+img,
+picture,
+video,
+iframe {
+    max-width: 100%;
+    height: auto;
+}
+
+img {
+    display: block;
+}
+
 body > main {
     flex: 1 0 auto;
 }
